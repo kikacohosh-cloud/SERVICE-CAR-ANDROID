@@ -28,7 +28,7 @@ jobs:
             if [ -e "$PROJECT_ROOT/$item" ]; then
               cp -a "$PROJECT_ROOT/$item" .
             fi
-          done
+          done      
           - name: Create KIKACO App Icon
         run: |
           mkdir -p app/src/main/res/drawable
